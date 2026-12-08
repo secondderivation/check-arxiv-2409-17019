@@ -1,0 +1,108 @@
+{
+ "C1": {
+  "TG_minus_HTG": {
+   "recomputed": 8.7,
+   "printed": 8.7,
+   "tolerance": 0.05,
+   "match": true
+  },
+  "TQ_minus_TG": {
+   "recomputed": 1.3,
+   "printed": 1.3,
+   "tolerance": 0.05,
+   "match": true
+  },
+  "LCDM_minus_HTG": {
+   "recomputed": 12.8,
+   "printed": 12.8,
+   "tolerance": 0.05,
+   "match": true
+  },
+  "CPL_minus_HTG": {
+   "recomputed": 6,
+   "printed": 6,
+   "tolerance": 0.5,
+   "match": true
+  }
+ },
+ "C2": {
+  "R_paper": {
+   "LCDM_vs_HTG": {
+    "delta_k": -4,
+    "delta_aic": 4.8,
+    "delta_bic": -18.3329,
+    "aic_scale": "4-7 considerably less support"
+   },
+   "CPL_vs_HTG": {
+    "delta_k": -3,
+    "delta_aic": 0,
+    "delta_bic": -17.3497,
+    "aic_scale": "<2 substantial support for both"
+   }
+  },
+  "R_closure": {
+   "LCDM_vs_HTG": {
+    "delta_k": -4,
+    "delta_aic": 4.8,
+    "delta_bic": -18.3329,
+    "aic_scale": "4-7 considerably less support"
+   },
+   "CPL_vs_HTG": {
+    "delta_k": -2,
+    "delta_aic": 2,
+    "delta_bic": -9.5664,
+    "aic_scale": "2-4 intermediate"
+   }
+  },
+  "R_sampled": {
+   "LCDM_vs_HTG": {
+    "delta_k": -3,
+    "delta_aic": 6.8,
+    "delta_bic": -10.5497,
+    "aic_scale": "4-7 considerably less support"
+   },
+   "CPL_vs_HTG": {
+    "delta_k": -1,
+    "delta_aic": 4,
+    "delta_bic": -1.7832,
+    "aic_scale": "4-7 considerably less support"
+   }
+  },
+  "R_paper_matches_printed": {
+   "aic_LCDM": true,
+   "aic_CPL": true,
+   "bic_LCDM": true,
+   "delta_k_LCDM": true,
+   "delta_k_CPL": true
+  },
+  "closure_consistency_note": "R_paper counts Lambda for LCDM (k = 1) but only w0, wa for CPL (k = 2); R_closure counts the dark-energy density in both."
+ },
+ "C3": {
+  "3h2_Omega_phi": 0.9855269999999997,
+  "sets": [
+   {
+    "color": "blue",
+    "V1": 5.29,
+    "V1_times_1_minus_V0": 0.3174,
+    "V1_over_ref": 5.3677,
+    "V_phi0_over_ref": 0.3221
+   },
+   {
+    "color": "yellow",
+    "V1": 2.67,
+    "V1_times_1_minus_V0": 0.9345,
+    "V1_over_ref": 2.7092,
+    "V_phi0_over_ref": 0.9482
+   },
+   {
+    "color": "green",
+    "V1": 2.24,
+    "V1_times_1_minus_V0": 0.6272,
+    "V1_over_ref": 2.2729,
+    "V_phi0_over_ref": 0.6364
+   }
+  ],
+  "note": "Arithmetic only; reported, not scored. The paper states V1 ~ 3 H0^2 Omega_phi only as a solver starting point."
+ },
+ "_script_sha256": "0c87b09ca71c4acb7997bd50f19391dc3839a2b6b4f75dc5d480bca0e0cbdbcb"
+}

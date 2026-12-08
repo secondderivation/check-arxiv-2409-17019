@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite the reviewed paper as well as this check."
+title: "Second Derivation review of 2409.17019v4"
+version: 0.1.0-rc2
+authors:
+  - name: Second Derivation
+url: https://github.com/secondderivation/check-arxiv-2409-17019
+references:
+  - type: article
+    title: "Matching current observational constraints with nonminimally coupled dark energy"
+    authors:
+      - name: "W. J. Wolf"
+      - name: "P. G. Ferreira"
+      - name: "C. García-García"
+    url: https://arxiv.org/abs/2409.17019v4

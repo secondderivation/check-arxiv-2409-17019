@@ -1,0 +1,16 @@
+{
+ "_about": "arXiv:2409.17019v4 values transcribed by hand by Claude A on 2026-11-30 from sources/2409.17019/src-v4/main_finalPRDletter.tex (Results and footnotes; Fig. 1 text; Table I).",
+ "chi2": {"HTG": 2424, "TG": 2432.7, "TQ": 2434, "LCDM": 2436.8, "CPL": 2430},
+ "printed_delta_chi2": {"TG_minus_HTG": 8.7, "TQ_minus_TG": 1.3, "LCDM_minus_HTG": 12.8, "CPL_minus_HTG": 6},
+ "printed_delta_k": {"LCDM_minus_HTG": -4, "CPL_minus_HTG": -3},
+ "printed_delta_aic": {"LCDM_minus_HTG": 4.8, "CPL_minus_HTG": 0},
+ "printed_delta_bic": {"LCDM_minus_HTG": -18.3},
+ "n_data": 2400,
+ "htg_params_listed_for_aic": ["V1", "V0", "xi", "lambda", "phi_dot_ini"],
+ "table1_de_priors": {"xi": [0, 3.5], "lambda": [0, 3.5], "V0": [0, 1.0]},
+ "fig1_sets": [{"color": "blue", "xi": 2.30, "lambda": 0.75, "V0": 0.94, "V1": 5.29, "w0": -0.82, "wa": -0.79},
+               {"color": "yellow", "xi": 1.50, "lambda": 0.82, "V0": 0.65, "V1": 2.67, "w0": -0.92, "wa": -0.23},
+               {"color": "green", "xi": 2.10, "lambda": 1.42, "V0": 0.72, "V1": 2.24, "w0": -0.93, "wa": -0.42}],
+ "fig1_cosmology": {"Omega_m": 0.31, "H0": 69},
+ "units_statement": "M_P = 1, V0 in units of M_P^2 (H0/h)^2; xi and lambda dimensionless; V1 tuned, starting point V1 ~ 3 H0^2 Omega_phi."
+}

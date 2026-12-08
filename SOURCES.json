@@ -1,0 +1,21 @@
+{
+  "paper": "2409.17019v4",
+  "url": "https://arxiv.org/abs/2409.17019v4",
+  "source_files": [
+    {
+      "name": "2409.17019v4.pdf",
+      "sha256": "5fe21bf2cb4578056fe972fe06087a3d077d52e3092649a0cadf99bae0af20e9"
+    },
+    {
+      "name": "2409.17019v4-src.tar.gz",
+      "sha256": "2cf96f4bba857ab902a44135949a0a4b2744f1b12b417d82341c8db908678ceb"
+    },
+    {
+      "name": "src-v4/main_finalPRDletter.tex",
+      "sha256": "e087dd9258b442e998e8c026405c142ca6567c3ed258fc83eed4e7c988a30e0c"
+    }
+  ],
+  "protocol_sha256": "b5712fff5d6b3376dd0863b92c5489fcf7b7e44c184b549844ad450865c34649",
+  "first_pass_ledger_commit": "edaa94f28354c6b013a83169e039971470ca5c20",
+  "inputs": "The numeric transcriptions or synthetic controls are included. Original paper files are identified here by hash."
+}
